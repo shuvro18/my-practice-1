@@ -1,0 +1,21 @@
+       body{
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            grid-template-rows: repeat(6, 200px);
+            gap: 3px;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+        }
+        .big-layout{
+            grid-column: span 6;
+            grid-row: span 2;
+        }
+        .normal{
+            grid-column: span 2;
+            grid-row:  span 2;
+        }
+        .small{
+            grid-column: span 2;
+        }
